@@ -36,6 +36,6 @@
 |---|---|
 | 後端 | Python（Django、Django REST Framework）、Java（Spring Boot、Spring Data JPA、Spring Security）、Node.js（Express） |
 | 資料庫 | SQL、PostgreSQL、SQLite、H2、ERD 設計 |
-| 前端 | Vue 3、JavaScript、HTML / CSS |
+| 前端 | JavaScript、HTML / CSS、Thymeleaf |
 | AI / 機器學習 | PyTorch、TensorFlow / Keras、Hugging Face Transformers、scikit-learn |
 | 自動化與整合 | n8n、LINE Messaging API、Google APIs |
