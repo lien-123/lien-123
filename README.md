@@ -26,7 +26,7 @@
 |---|---|---|
 | [深度學習專案集](https://github.com/lien-123/deep-learning-projects) | 電腦視覺、自然語言處理與強化學習三項實作；BERT 情緒分析測試準確率 89.0% | PyTorch、TensorFlow、Hugging Face Transformers |
 | [網路銀行轉帳系統](https://github.com/lien-123/bankproj4) | 小組課程專案，負責後端與前後端串接；實作 Token 驗證、BCrypt 密碼雜湊與交易一致性控制。另有 [Django 原型版](https://github.com/lien-123/bankproj) | Spring Boot、Spring Security、JPA |
-| Qbit 遊戲化學習平台 | 畢業專題，負責後端與前後端串接；教師上傳 PDF 教材後由 AI 自動出題，轉換為 RPG 關卡與全班即時對戰 | Node.js、Express、PostgreSQL、JWT |
+| [Qbit 遊戲化學習平台](https://github.com/SeanKang027/MIS-Project) | 畢業專題，負責後端與前後端串接；教師上傳 PDF 教材後由 AI 自動出題，轉換為 RPG 關卡與全班即時對戰 | Node.js、Express、PostgreSQL、JWT |
 | [LINE AI 個人行動助理](https://github.com/lien-123/line-bot-n8n-assistant) | 個人專案，以自然語言查天氣、記帳、排行程，由 Gemini Agent 判斷要呼叫的工具 | n8n、Google Gemini、LINE Messaging API |
 
 
